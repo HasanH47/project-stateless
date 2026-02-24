@@ -1,0 +1,20 @@
+{
+  "name": "project-stateless-signaling",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-02-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "CHUNK_ROOM",
+        "class_name": "ChunkRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_classes": ["ChunkRoom"]
+    }
+  ]
+}

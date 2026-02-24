@@ -1,0 +1,15 @@
+{
+  "name": "project-stateless-signaling",
+  "version": "1.0.0",
+  "description": "Signaling server for Project Stateless (Cloudflare Worker with WebSocket)",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250224.0",
+    "typescript": "^5.7.2",
+    "wrangler": "^4.0.0"
+  }
+}
